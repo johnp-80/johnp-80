@@ -1,12 +1,3 @@
-
-kofiKo-fi:
-yourname
-
-Previous
-Reorder Sections
-Preview
-Markdown
-Copy
 Hi 👋 My name is John Penland
 =============================
 
